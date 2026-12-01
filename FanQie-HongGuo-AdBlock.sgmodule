@@ -49,6 +49,8 @@ DOMAIN-SUFFIX,default.ixigua.com,REJECT
 DOMAIN,sf3-ttcdn-tos.pstatp.com,REJECT
 DOMAIN,msync-im1-vip6-std.easemob.com,REJECT
 DOMAIN-KEYWORD,reading-ad,REJECT
+DOMAIN-KEYWORD,novelapp.fqnovelvod,REJECT
+DOMAIN-KEYWORD,novelapp.qznovelvod,REJECT
 DOMAIN-KEYWORD,applog-hl.fqnovel,REJECT
 DOMAIN-KEYWORD,applog-lq.fqnovel,REJECT
 DOMAIN-KEYWORD,mon11-misc,REJECT
@@ -98,5 +100,5 @@ DOMAIN-SUFFIX,fqnovel.com,DIRECT
 ^https?:\/\/[^\/]*stark-cdn\.bdgp\.cc\/ - reject-200
 
 [MITM]
-hostname = %APPEND% dig.bdurl.net, *.bdurl.net, dig.zjurl.cn, *.zjurl.cn, pitaya.bytedance.com, *httpdns*.bytedance.com, *.ugsdk.cn, *ad-sign.byteimg.com, *mgsdk-sign.byteimg.com, *luckycat.byteimg.com, *.dailygn.com, ads3-normal-hl.zijieapi.com, ads5-normal-lq.zijieapi.com, ads5-normal.zijieapi.com, *effectcdn-tos.byteeffecttos.com, *sourcecdn.bytegecko.com, *ncdn.bytegecko.com, *stark-cdn.bdgp.cc
+hostname = %APPEND% ads*-normal*.zijieapi.com, dig.bdurl.net, *.bdurl.net, dig.zjurl.cn, *.zjurl.cn, pitaya.bytedance.com, *httpdns*.bytedance.com, *.ugsdk.cn, *ad-sign.byteimg.com, *mgsdk-sign.byteimg.com, *luckycat.byteimg.com, *.dailygn.com, ads3-normal-hl.zijieapi.com, ads5-normal-lq.zijieapi.com, ads5-normal.zijieapi.com, *effectcdn-tos.byteeffecttos.com, *sourcecdn.bytegecko.com, *ncdn.bytegecko.com, *stark-cdn.bdgp.cc
 skip-server-cert-verify = true
