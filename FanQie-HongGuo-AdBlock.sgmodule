@@ -3,69 +3,53 @@
 #!category=广告拦截
 
 [Rule]
-DOMAIN,dig.bdurl.net,REJECT
-DOMAIN-SUFFIX,bdurl.net,REJECT
-DOMAIN,dig.zjurl.cn,REJECT
-DOMAIN-SUFFIX,zjurl.cn,REJECT
-DOMAIN,pitaya.bytedance.com,REJECT
-DOMAIN-SUFFIX,httpdns.bytedance.com,REJECT
-DOMAIN-SUFFIX,httpdns.volces.com,REJECT
-IP-CIDR,8.129.43.221/32,REJECT,no-resolve
+DOMAIN,dig.bdurl.net,REJECT,pre-matching
+DOMAIN-SUFFIX,bdurl.net,REJECT,pre-matching
+DOMAIN,dig.zjurl.cn,REJECT,pre-matching
+DOMAIN-SUFFIX,zjurl.cn,REJECT,pre-matching
+DOMAIN,pitaya.bytedance.com,REJECT,pre-matching
+DOMAIN-SUFFIX,httpdns.bytedance.com,REJECT,pre-matching
+DOMAIN-SUFFIX,httpdns.volces.com,REJECT,pre-matching
+IP-CIDR,112.90.43.196/32,REJECT,no-resolve
+IP-CIDR,8.134.240.5/32,REJECT,no-resolve
+IP-CIDR,8.134.241.7/32,REJECT,no-resolve
 IP-CIDR,139.196.208.61/32,REJECT,no-resolve
 IP-CIDR,8.133.123.144/32,REJECT,no-resolve
-IP-CIDR,8.134.240.5/32,REJECT,no-resolve
-IP-CIDR,112.90.43.196/32,REJECT,no-resolve
-IP-CIDR,101.36.166.16/32,REJECT,no-resolve
-IP-CIDR,101.36.166.18/32,REJECT,no-resolve
-IP-CIDR,49.71.37.101/32,REJECT,no-resolve
-IP-CIDR,117.71.105.23/32,REJECT,no-resolve
-IP-CIDR,218.94.207.205/32,REJECT,no-resolve
-IP-CIDR,117.92.229.188/32,REJECT,no-resolve
-IP-CIDR,180.96.2.114/32,REJECT,no-resolve
 DEST-PORT,53,REJECT
-DOMAIN-SUFFIX,dailygn.com,REJECT
-DOMAIN-SUFFIX,sjxydc.com,REJECT
-DOMAIN-SUFFIX,zzcdnx.com,REJECT
-DOMAIN-KEYWORD,mgsdk-sign,REJECT-TINYGIF
-DOMAIN-KEYWORD,ad-sign.byteimg,REJECT-TINYGIF
-DOMAIN-KEYWORD,luckycat.byteimg,REJECT-TINYGIF
-DOMAIN-KEYWORD,novel-ad,REJECT-TINYGIF
-DOMAIN-KEYWORD,ads3-normal,REJECT
-DOMAIN-KEYWORD,ads5-normal,REJECT
-DOMAIN,ma.zijieapi.com,REJECT
-DOMAIN-SUFFIX,bdgp.cc,REJECT
-DOMAIN-KEYWORD,sourcecdn.bytegecko,REJECT
-DOMAIN-SUFFIX,pangolin-sdk-toutiao.com,REJECT
-DOMAIN-SUFFIX,pangolin-sdk-toutiao-b.com,REJECT
-DOMAIN-SUFFIX,pangolin-sdk-toutiao1.com,REJECT
-DOMAIN-SUFFIX,pglstatp-toutiao.com,REJECT
-DOMAIN-SUFFIX,pglstatp.com,REJECT
-DOMAIN-SUFFIX,pangle.io,REJECT
-DOMAIN-SUFFIX,oceanengine.com,REJECT
-DOMAIN-KEYWORD,pangolin,REJECT
-DOMAIN-KEYWORD,gromore,REJECT
-DOMAIN-SUFFIX,novelapp.ixigua.com,REJECT
-DOMAIN-SUFFIX,default.ixigua.com,REJECT
-DOMAIN,sf3-ttcdn-tos.pstatp.com,REJECT
-DOMAIN,msync-im1-vip6-std.easemob.com,REJECT
-DOMAIN-KEYWORD,reading-ad,REJECT
-DOMAIN-KEYWORD,novelapp.fqnovelvod,REJECT
-DOMAIN-KEYWORD,novelapp.qznovelvod,REJECT
-DOMAIN-KEYWORD,applog-hl.fqnovel,REJECT
-DOMAIN-KEYWORD,applog-lq.fqnovel,REJECT
-DOMAIN-KEYWORD,mon11-misc,REJECT
-DOMAIN-KEYWORD,-misc-hl.fqnovel,REJECT
-DOMAIN-KEYWORD,-misc-lq.fqnovel,REJECT
-DOMAIN,dm.toutiao.com,REJECT
-DOMAIN,dm.bytedance.com,REJECT
-DOMAIN,mon.snssdk.com,REJECT
-DOMAIN,extlog.snssdk.com,REJECT
-DOMAIN,toblog.ctobsnssdk.com,REJECT
-DOMAIN,bds.snssdk.com,REJECT
-DOMAIN-SUFFIX,ugsdk.cn,REJECT
-DOMAIN-KEYWORD,praisewindow,REJECT
-DOMAIN-KEYWORD,ug-growth,REJECT
-DOMAIN-KEYWORD,growth-api,REJECT
+
+DOMAIN-KEYWORD,ads-normal,REJECT,pre-matching
+DOMAIN-KEYWORD,bsync,REJECT,pre-matching
+DOMAIN-KEYWORD,gecko,REJECT,pre-matching
+DOMAIN-KEYWORD,saveu5-normal,REJECT,pre-matching
+DOMAIN-KEYWORD,minigame5-normal,REJECT,pre-matching
+
+DOMAIN-KEYWORD,ad-sign.byteimg,REJECT-TINYGIF,pre-matching
+DOMAIN-KEYWORD,mgsdk-sign,REJECT-TINYGIF,pre-matching
+DOMAIN-KEYWORD,luckycat,REJECT-TINYGIF,pre-matching
+DOMAIN-KEYWORD,dailygn,REJECT,pre-matching
+DOMAIN-KEYWORD,sourcecdn.bytegecko,REJECT,pre-matching
+DOMAIN-SUFFIX,bdgp.cc,REJECT,pre-matching
+DOMAIN-SUFFIX,pangle.io,REJECT,pre-matching
+DOMAIN-SUFFIX,oceanengine.com,REJECT,pre-matching
+DOMAIN-KEYWORD,pangolin,REJECT,pre-matching
+DOMAIN-KEYWORD,gromore,REJECT,pre-matching
+
+DOMAIN-KEYWORD,reading-ad,REJECT,pre-matching
+DOMAIN-KEYWORD,novelapp.fqnovelvod,REJECT,pre-matching
+DOMAIN-KEYWORD,novelapp.qznovelvod,REJECT,pre-matching
+
+DOMAIN-KEYWORD,mon11-misc,REJECT-DROP,pre-matching
+DOMAIN-KEYWORD,mon3-misc,REJECT-DROP,pre-matching
+DOMAIN,ma.zijieapi.com,REJECT,pre-matching
+DOMAIN-KEYWORD,applog-hl.fqnovel,REJECT,pre-matching
+DOMAIN-KEYWORD,applog-lq.fqnovel,REJECT,pre-matching
+
+DOMAIN-SUFFIX,sjxydc.com,REJECT,pre-matching
+DOMAIN-SUFFIX,zzcdnx.com,REJECT,pre-matching
+DOMAIN-SUFFIX,ugsdk.cn,REJECT,pre-matching
+
+DOMAIN-KEYWORD,polaris5-normal,REJECT,pre-matching
+
 DOMAIN-SUFFIX,toutiaoapi.com,DIRECT
 DOMAIN-SUFFIX,bytetos.com,DIRECT
 DOMAIN-SUFFIX,toutiaostatic.com,DIRECT
@@ -82,23 +66,14 @@ DOMAIN-SUFFIX,fqnovelstatic.com,DIRECT
 DOMAIN-SUFFIX,fqnovel.com,DIRECT
 
 [URL Rewrite]
-^https?:\/\/dig\.bdurl\.net\/ - reject
-^https?:\/\/dig\.zjurl\.cn\/ - reject
-^https?:\/\/pitaya\.bytedance\.com\/ - reject
-^https?:\/\/[^\/]*httpdns[^\/]*\.bytedance\.com\/ - reject
-^https?:\/\/[^\/]*reading-ad[^\/]*\/ - reject
-^https?:\/\/[^\/]*\.ugsdk\.cn\/ - reject
 ^https?:\/\/[^\/]*ad-sign\.byteimg\.com\/ - reject-tinygif
 ^https?:\/\/[^\/]*mgsdk-sign\.byteimg\.com\/ - reject-tinygif
 ^https?:\/\/[^\/]*luckycat\.byteimg\.com\/ - reject-tinygif
-^https?:\/\/[^\/]*\.dailygn\.com\/ - reject-200
-^https?:\/\/ads\d*-normal[^\/]*\.zijieapi\.com\/ - reject-dict
-^https?:\/\/[^\/]*effectcdn-tos\.byteeffecttos\.com\/ - reject-200
-^https?:\/\/[^\/]*sourcecdn\.bytegecko\.com\/ - reject-200
-^https?:\/\/[^\/]*ncdn\.bytegecko\.com\/ - reject-200
-^https?:\/\/[^\/]*-pitaya\.bytetos\.com\/ - reject-200
-^https?:\/\/[^\/]*stark-cdn\.bdgp\.cc\/ - reject-200
+^https?:\/\/[^\/]*dailygn\.com\/ - reject-200
+^https?:\/\/[^\/]*reading-ad[^\/]*\/ - reject
+^https?:\/\/[^\/]*ads\d*-normal[^\/]*\.zijieapi\.com\/ - reject-dict
 
 [MITM]
-hostname = %APPEND% ads*-normal*.zijieapi.com, dig.bdurl.net, *.bdurl.net, dig.zjurl.cn, *.zjurl.cn, pitaya.bytedance.com, *httpdns*.bytedance.com, *.ugsdk.cn, *ad-sign.byteimg.com, *mgsdk-sign.byteimg.com, *luckycat.byteimg.com, *.dailygn.com, ads3-normal-hl.zijieapi.com, ads5-normal-lq.zijieapi.com, ads5-normal.zijieapi.com, *effectcdn-tos.byteeffecttos.com, *sourcecdn.bytegecko.com, *ncdn.bytegecko.com, *stark-cdn.bdgp.cc
+hostname = %APPEND% *ad-sign.byteimg.com, *mgsdk-sign.byteimg.com, *luckycat.byteimg.com, *.dailygn.com, *.ugsdk.cn
+hostname = %APPEND% dig.bdurl.net, *.bdurl.net, dig.zjurl.cn, *.zjurl.cn, pitaya.bytedance.com, *httpdns*.bytedance.com
 skip-server-cert-verify = true
