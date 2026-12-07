@@ -17,15 +17,17 @@ IP-CIDR,139.196.208.61/32,REJECT,no-resolve
 IP-CIDR,8.133.123.144/32,REJECT,no-resolve
 DEST-PORT,53,REJECT
 
-DOMAIN-KEYWORD,ads-normal,REJECT,pre-matching
+DOMAIN-KEYWORD,ads,REJECT,pre-matching
+DOMAIN-KEYWORD,minigame,REJECT,pre-matching
 DOMAIN-KEYWORD,bsync,REJECT,pre-matching
 DOMAIN-KEYWORD,gecko,REJECT,pre-matching
 DOMAIN-KEYWORD,saveu5-normal,REJECT,pre-matching
-DOMAIN-KEYWORD,minigame5-normal,REJECT,pre-matching
+DOMAIN-KEYWORD,searchpstatp,REJECT,pre-matching
 
 DOMAIN-KEYWORD,ad-sign.byteimg,REJECT-TINYGIF,pre-matching
 DOMAIN-KEYWORD,mgsdk-sign,REJECT-TINYGIF,pre-matching
 DOMAIN-KEYWORD,luckycat,REJECT-TINYGIF,pre-matching
+DOMAIN-KEYWORD,orange-sign,REJECT-TINYGIF,pre-matching
 DOMAIN-KEYWORD,dailygn,REJECT,pre-matching
 DOMAIN-KEYWORD,sourcecdn.bytegecko,REJECT,pre-matching
 DOMAIN-SUFFIX,bdgp.cc,REJECT,pre-matching
@@ -41,14 +43,17 @@ DOMAIN-KEYWORD,novelapp.qznovelvod,REJECT,pre-matching
 DOMAIN-KEYWORD,mon11-misc,REJECT-DROP,pre-matching
 DOMAIN-KEYWORD,mon3-misc,REJECT-DROP,pre-matching
 DOMAIN,ma.zijieapi.com,REJECT,pre-matching
-DOMAIN-KEYWORD,applog-hl.fqnovel,REJECT,pre-matching
-DOMAIN-KEYWORD,applog-lq.fqnovel,REJECT,pre-matching
+DOMAIN-KEYWORD,applog,REJECT,pre-matching
 
 DOMAIN-SUFFIX,sjxydc.com,REJECT,pre-matching
 DOMAIN-SUFFIX,zzcdnx.com,REJECT,pre-matching
 DOMAIN-SUFFIX,ugsdk.cn,REJECT,pre-matching
 
+DOMAIN-KEYWORD,imapi,REJECT,pre-matching
+DOMAIN-KEYWORD,polaris3-normal,REJECT,pre-matching
 DOMAIN-KEYWORD,polaris5-normal,REJECT,pre-matching
+DOMAIN-KEYWORD,mssdk3-normal,REJECT,pre-matching
+DOMAIN-KEYWORD,abtest,REJECT,pre-matching
 
 DOMAIN-SUFFIX,toutiaoapi.com,DIRECT
 DOMAIN-SUFFIX,bytetos.com,DIRECT
@@ -57,7 +62,8 @@ DOMAIN-KEYWORD,mssdk,DIRECT
 DOMAIN-KEYWORD,polaris,DIRECT
 DOMAIN-KEYWORD,tnc,DIRECT
 DOMAIN-SUFFIX,douyinpic.com,DIRECT
-DOMAIN-SUFFIX,byteimg.com,DIRECT
+DOMAIN,p3-novel.byteimg.com,DIRECT
+DOMAIN,p6-novel.byteimg.com,DIRECT
 DOMAIN-SUFFIX,snssdk.com,DIRECT
 DOMAIN-SUFFIX,qznovelvod.com,DIRECT
 DOMAIN-SUFFIX,fqnovelvod.com,DIRECT
